@@ -77017,9 +77017,20 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 6f71891b591c28249afcc01d4ef0d84d, type: 3}
   sfxAngryList:
   - {fileID: 8300000, guid: 69af523a01dace746871720ba871b181, type: 3}
-  sfxCathappyList: []
-  sfxCatsadList: []
-  sfxWantsFoodList: []
+  - {fileID: 8300000, guid: 4c8887dc13cf883469758bf6a17ca622, type: 3}
+  sfxCathappyList:
+  - {fileID: 8300000, guid: fe831593d2387d9468dc930223227683, type: 3}
+  - {fileID: 8300000, guid: 50cc350c56bd1064ab3c5132e4f59648, type: 3}
+  - {fileID: 8300000, guid: 72cd87914df23b44f8a9598ec7ee6474, type: 3}
+  - {fileID: 8300000, guid: a16242f1d05aa844d8122a6ca0cd45eb, type: 3}
+  sfxCatsadList:
+  - {fileID: 8300000, guid: 972e9479135b2e943ba9d932700d940f, type: 3}
+  - {fileID: 8300000, guid: a077ea1ed55a00c4393ef2250cf25c5a, type: 3}
+  sfxWantsFoodList:
+  - {fileID: 8300000, guid: 9940429162720314e8827c70c48133d4, type: 3}
+  - {fileID: 8300000, guid: 11bece9422c086e4a8fc806164654f8a, type: 3}
+  - {fileID: 8300000, guid: 0843587d70b58c648970a60ac1dd4708, type: 3}
+  - {fileID: 8300000, guid: bfa1a5008df88dd48ada3283bc4b5cb1, type: 3}
   sfxPickUpCatList:
   - {fileID: 8300000, guid: a3f88c818071edb48ac758e3ef904cd5, type: 3}
   sfxPutDownCat: {fileID: 8300000, guid: ea16afa7f56190a4ba10d7ac26d1213f, type: 3}
