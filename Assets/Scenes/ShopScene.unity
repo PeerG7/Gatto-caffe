@@ -77007,6 +77007,23 @@ MonoBehaviour:
   sfxComputerOpen: {fileID: 8300000, guid: c04ef340c49f9434a91d7526f7826479, type: 3}
   sfxPaperFold: {fileID: 8300000, guid: bba50fd55e7ae83428a9189fb5b3cfcd, type: 3}
   sfxBookClose: {fileID: 8300000, guid: 49091b1e27cce2d4e8bf6e3a01d40527, type: 3}
+  sfxMeowList:
+  - {fileID: 8300000, guid: 0ae3f8536ee42aa4e8a56d598811c901, type: 3}
+  - {fileID: 8300000, guid: 6fe39d5f147dd2043a282d627a839d9c, type: 3}
+  - {fileID: 8300000, guid: e5c2790373869b843953071450465a98, type: 3}
+  - {fileID: 8300000, guid: 6efe42712b77f1942a9ab82beb57cdb1, type: 3}
+  - {fileID: 8300000, guid: cd51da5cf2aac6e47b3ef713d4286a25, type: 3}
+  - {fileID: 8300000, guid: 2d0f045b51ae5ee498f6fb08f00cc190, type: 3}
+  - {fileID: 8300000, guid: 6f71891b591c28249afcc01d4ef0d84d, type: 3}
+  sfxAngryList:
+  - {fileID: 8300000, guid: 69af523a01dace746871720ba871b181, type: 3}
+  sfxCathappyList: []
+  sfxCatsadList: []
+  sfxWantsFoodList: []
+  sfxPickUpCatList:
+  - {fileID: 8300000, guid: a3f88c818071edb48ac758e3ef904cd5, type: 3}
+  sfxPutDownCat: {fileID: 8300000, guid: ea16afa7f56190a4ba10d7ac26d1213f, type: 3}
+  sfxServeFood: {fileID: 8300000, guid: 37daf482bf530384298b74bfa8b27168, type: 3}
   fadeDuration: 1
   maxVolume: 1
   endOfDayFadeDuration: 5

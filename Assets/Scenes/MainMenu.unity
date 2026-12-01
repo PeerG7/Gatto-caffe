@@ -768,6 +768,7 @@ MonoBehaviour:
   showOnKeyboardMouse: []
   showOnGamepad: []
   reapplyEveryFrame: 1
+  forceSwitch: 1
   warnIfMissing: 1
 --- !u!114 &204352595
 MonoBehaviour:
@@ -1229,6 +1230,7 @@ MonoBehaviour:
   showOnKeyboardMouse: []
   showOnGamepad: []
   reapplyEveryFrame: 1
+  forceSwitch: 1
   warnIfMissing: 1
 --- !u!114 &772007077
 MonoBehaviour:
@@ -1760,6 +1762,7 @@ MonoBehaviour:
   showOnKeyboardMouse: []
   showOnGamepad: []
   reapplyEveryFrame: 1
+  forceSwitch: 1
   warnIfMissing: 1
 --- !u!114 &1134968728
 MonoBehaviour:
@@ -1859,6 +1862,7 @@ MonoBehaviour:
   showOnGamepad:
   - {fileID: 0}
   reapplyEveryFrame: 1
+  forceSwitch: 1
   warnIfMissing: 1
 --- !u!114 &1182929316
 MonoBehaviour:
@@ -2423,6 +2427,7 @@ MonoBehaviour:
   showOnGamepad:
   - {fileID: 1404174750}
   reapplyEveryFrame: 1
+  forceSwitch: 1
   warnIfMissing: 1
 --- !u!114 &1404174753
 MonoBehaviour:
@@ -2702,6 +2707,10 @@ MonoBehaviour:
   sfxComputerOpen: {fileID: 8300000, guid: c04ef340c49f9434a91d7526f7826479, type: 3}
   sfxPaperFold: {fileID: 8300000, guid: bba50fd55e7ae83428a9189fb5b3cfcd, type: 3}
   sfxBookClose: {fileID: 8300000, guid: 49091b1e27cce2d4e8bf6e3a01d40527, type: 3}
+  sfxPickUpCatList:
+  - {fileID: 8300000, guid: a3f88c818071edb48ac758e3ef904cd5, type: 3}
+  sfxPutDownCat: {fileID: 8300000, guid: ea16afa7f56190a4ba10d7ac26d1213f, type: 3}
+  sfxServeFood: {fileID: 8300000, guid: 37daf482bf530384298b74bfa8b27168, type: 3}
   fadeDuration: 1
   maxVolume: 1
   endOfDayFadeDuration: 5

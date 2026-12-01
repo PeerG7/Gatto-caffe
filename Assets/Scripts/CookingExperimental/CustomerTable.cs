@@ -217,6 +217,9 @@ public class CustomerTable : MonoBehaviour
 
         targetNPC.StartEatingProcess();
 
+        // 🔊 เสียงให้อาหารแมวสำเร็จ (ดังทั้งตอนผู้เล่นเสิร์ฟและ AutoServerBot เสิร์ฟ)
+        if (AudioManager.instance != null) AudioManager.instance.PlayServeFood();
+
         // 🌟 อัปเดตเควสเฉพาะตอนเสิร์ฟสำเร็จจริงๆ เท่านั้น
         if (MainQuestManager.Instance != null && MainQuestManager.Instance.currentQuest == MainQuestManager.QuestStep.ServeFood)
         {

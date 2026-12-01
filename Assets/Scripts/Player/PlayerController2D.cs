@@ -138,6 +138,12 @@ public class PlayerController2D : MonoBehaviour
             }
         }
 
+        // 🔊 เล่นเสียงอุ้ม (สุ่ม 1 ใน 3) เฉพาะเมื่ออุ้มแมวอยู่จริง
+        if (isHoldingCat && heldCatObject != null && AudioManager.instance != null)
+        {
+            AudioManager.instance.PlayPickUpCat();
+        }
+
         if (playerInventory != null)
         {
             playerInventory.ClearItem();
@@ -172,6 +178,9 @@ public class PlayerController2D : MonoBehaviour
                 agent.enabled = true;
                 if (agent.isOnNavMesh) agent.Warp(targetPosition);
             }
+
+            // 🔊 เล่นเสียงวาง เฉพาะเมื่อมีแมวที่ถูกอุ้มอยู่จริง
+            if (AudioManager.instance != null) AudioManager.instance.PlayPutDownCat();
         }
 
         heldCatObject = null;

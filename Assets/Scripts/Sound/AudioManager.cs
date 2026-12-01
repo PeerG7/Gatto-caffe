@@ -37,6 +37,30 @@ public class AudioManager : MonoBehaviour
     public AudioClip sfxPaperFold;        // 11. เสียงพับกระดาษ (สมุด)
     public AudioClip sfxBookClose;        // 12. เสียงปิดสมุด (กด Exit / Esc)
 
+    [Header("Random SFX Lists (ใส่หลายเสียงได้ — จะสุ่ม 1 เสียงทุกครั้ง ไม่ซ้ำเสียงเดิมติดกัน)")]
+    [Tooltip("ถ้า List ว่าง จะใช้เสียงเดี่ยวด้านบนแทน (sfxMeow / sfxAngry / sfxCathappy / sfxCatsad / sfxWantsFood)")]
+    public AudioClip[] sfxMeowList;         // แมวร้องตอนถูกเรียกเข้าร้าน
+    public AudioClip[] sfxAngryList;        // แมวโกรธ
+    public AudioClip[] sfxCathappyList;     // แมวดีใจ
+    public AudioClip[] sfxCatsadList;       // แมวเศร้า
+    public AudioClip[] sfxWantsFoodList;    // แมวต้องการอาหาร
+    private int lastMeowIndex = -1;
+    private int lastAngryIndex = -1;
+    private int lastCathappyIndex = -1;
+    private int lastCatsadIndex = -1;
+    private int lastWantsFoodIndex = -1;
+
+    [Header("Carry Cat SFX")]
+    [Tooltip("เสียงอุ้มแมว — ลากใส่ 3 เสียง จะสุ่มเล่น 1 เสียงทุกครั้งที่อุ้ม (ไม่ซ้ำเสียงเดิมติดกัน)")]
+    public AudioClip[] sfxPickUpCatList;
+    private int lastPickUpCatIndex = -1;
+    [Tooltip("เสียงวางแมว (เสียงเดียว)")]
+    public AudioClip sfxPutDownCat;
+
+    [Header("Serve Food SFX")]
+    [Tooltip("เสียงหลังให้อาหารแมวสำเร็จ (give_food.mp3)")]
+    public AudioClip sfxServeFood;
+
     [Header("Fade Settings")]
     [Range(0.1f, 3f)] public float fadeDuration = 1f;
     [Range(0f, 1f)] public float maxVolume = 1f;
@@ -194,10 +218,10 @@ public class AudioManager : MonoBehaviour
     // ── Public SFX API ───────────────────────────────────
 
     /// <summary>แมวร้องตอนถูกเรียกเข้าร้าน</summary>
-    public void PlayMeow() => PlaySFX(sfxMeow);
+    public void PlayMeow() => PlayRandomSFX(sfxMeowList, sfxMeow, ref lastMeowIndex);
 
     /// <summary>แมวโกรธออกร้านโดยไม่ได้รับอาหาร</summary>
-    public void PlayAngry() => PlaySFX(sfxAngry);
+    public void PlayAngry() => PlayRandomSFX(sfxAngryList, sfxAngry, ref lastAngryIndex);
 
     /// <summary>แมวมาถึงเก้าอี้แล้วนั่งลง</summary>
     public void PlaySitDown() => PlaySFX(sfxSitDown);
@@ -212,13 +236,13 @@ public class AudioManager : MonoBehaviour
     public void PlayEndOfDay() => PlaySFX(sfxEndOfDay);
 
     /// <summary>หลังแมวได้อาหาร</summary>
-    public void Cathappy() => PlaySFX(sfxCathappy);
+    public void Cathappy() => PlayRandomSFX(sfxCathappyList, sfxCathappy, ref lastCathappyIndex);
 
     /// <summary>หลังแมวไม่ได้อาหาร</summary>
-    public void Catsad() => PlaySFX(sfxCatsad);
+    public void Catsad() => PlayRandomSFX(sfxCatsadList, sfxCatsad, ref lastCatsadIndex);
 
     /// <summary>แมว (ทั่วไป) ต้องการอาหาร — ใช้เป็นค่า default เวลา NPC ตัวใดไม่ได้ตั้งเสียงเฉพาะตัวไว้</summary>
-    public void PlayWantsFood() => PlaySFX(sfxWantsFood);
+    public void PlayWantsFood() => PlayRandomSFX(sfxWantsFoodList, sfxWantsFood, ref lastWantsFoodIndex);
 
     /// <summary>วางเฟอร์นิเจอร์สำเร็จ</summary>
     public void PlayPlaceFurniture() => PlaySFX(sfxPlaceFurniture);
@@ -238,10 +262,50 @@ public class AudioManager : MonoBehaviour
     /// <summary>เสียงปิดสมุด</summary>
     public void PlayBookClose() => PlaySFX(sfxBookClose);
 
+    /// <summary>อุ้มแมวขึ้นตัว — สุ่ม 1 เสียงจาก sfxPickUpCatList (ไม่ซ้ำเสียงเดิมติดกัน)</summary>
+    public void PlayPickUpCat()
+    {
+        if (sfxPickUpCatList == null || sfxPickUpCatList.Length == 0) return;
+
+        int index = Random.Range(0, sfxPickUpCatList.Length);
+        if (sfxPickUpCatList.Length > 1 && index == lastPickUpCatIndex)
+            index = (index + 1) % sfxPickUpCatList.Length;
+
+        lastPickUpCatIndex = index;
+        PlaySFX(sfxPickUpCatList[index]);
+    }
+
+    /// <summary>วางแมวลง</summary>
+    public void PlayPutDownCat() => PlaySFX(sfxPutDownCat);
+
+    /// <summary>ให้อาหารแมวสำเร็จ</summary>
+    public void PlayServeFood() => PlaySFX(sfxServeFood);
+
     void PlaySFX(AudioClip clip)
     {
         if (clip == null || sfxSource == null) return;
         sfxSource.PlayOneShot(clip);
+    }
+
+    /// <summary>
+    /// สุ่มเล่น 1 เสียงจาก list (ไม่ซ้ำเสียงเดิมติดกัน)
+    /// ถ้า list ว่าง หรือช่องที่สุ่มได้ไม่มีเสียง → ใช้เสียงเดี่ยว (fallback) แทน
+    /// </summary>
+    void PlayRandomSFX(AudioClip[] list, AudioClip fallback, ref int lastIndex)
+    {
+        if (list == null || list.Length == 0)
+        {
+            PlaySFX(fallback);
+            return;
+        }
+
+        int index = Random.Range(0, list.Length);
+        if (list.Length > 1 && index == lastIndex)
+            index = (index + 1) % list.Length;
+
+        lastIndex = index;
+        AudioClip clip = list[index];
+        PlaySFX(clip != null ? clip : fallback);
     }
 
     // ── Coroutines ───────────────────────────────────────
