@@ -2685,7 +2685,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b9180a8e7d84bc34f9181049620e7336, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AudioManager
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1415284347}
   sfxSource: {fileID: 0}
   menuMusic: {fileID: 8300000, guid: f26eab0c6bcc9cd449aff658d2bb4103, type: 3}
   gameMusic: {fileID: 8300000, guid: ea227e04830a83147ad0a7e93daed4f5, type: 3}
