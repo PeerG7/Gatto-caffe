@@ -10,8 +10,12 @@ public class PlayerController2D : MonoBehaviour
     public float moveSpeed = 5f;
     public LayerMask wallLayer;
 
+    [Tooltip("Collider ที่ใช้เช็กการชนกำแพง (ขนาดใกล้เคียงตัว Player / เท้า) — ลาก CapsuleCollider2D (หรือ CircleCollider2D) ตัวบน Player มาใส่\n" +
+             "เว้นว่าง = ใช้ CapsuleCollider2D ตัวแรกบน Player ถ้าไม่มีจะใช้ CircleCollider2D")]
+    public Collider2D bodyCollider;
+
     private Rigidbody2D rb;
-    private CircleCollider2D col;
+    private Collider2D col;
     private Animator animator;
     private SpriteRenderer spriteRenderer;
     private PlayerInventory playerInventory;
@@ -68,7 +72,7 @@ public class PlayerController2D : MonoBehaviour
     void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
-        col = GetComponent<CircleCollider2D>();
+        col = bodyCollider != null ? bodyCollider : FindBodyCollider();
 
         animator = GetComponentInChildren<Animator>();
         spriteRenderer = GetComponentInChildren<SpriteRenderer>();
@@ -334,22 +338,54 @@ public class PlayerController2D : MonoBehaviour
         rb.MovePosition(newPos);
     }
 
+    // หา Collider ตัวชนกำแพงบน Player (Capsule ก่อน ถ้าไม่มีใช้ Circle)
+    Collider2D FindBodyCollider()
+    {
+        Collider2D c = GetComponent<CapsuleCollider2D>();
+        if (c == null) c = GetComponent<CircleCollider2D>();
+        return c;
+    }
+
     bool IsBlocked(Vector2 direction)
     {
         if (col == null || direction == Vector2.zero) return false;
 
-        RaycastHit2D hit = Physics2D.CircleCast(
-            rb.position + col.offset,
-            col.radius * 0.9f,
-            direction.normalized,
-            direction.magnitude + 0.05f,
-            wallLayer
-        );
+        // ใช้ขนาดจริงของ Collider (รวม Offset และ Scale แล้ว) ย่อ 10% เหมือนเดิมกันเสียดสีกำแพง
+        // แล้วชดเชยกับตำแหน่งฟิสิกส์ล่าสุดของ Rigidbody (เผื่อเปิด Interpolate)
+        Bounds b = col.bounds;
+        Vector2 center = (Vector2)b.center + (rb.position - (Vector2)transform.position);
+        Vector2 dir = direction.normalized;
+        float dist = direction.magnitude + 0.05f;
+
+        RaycastHit2D hit;
+        CapsuleCollider2D capsule = col as CapsuleCollider2D;
+        if (capsule != null)
+        {
+            hit = Physics2D.CapsuleCast(
+                center,
+                new Vector2(b.size.x, b.size.y) * 0.9f,
+                capsule.direction,
+                0f,
+                dir,
+                dist,
+                wallLayer
+            );
+        }
+        else
+        {
+            hit = Physics2D.CircleCast(
+                center,
+                Mathf.Max(b.extents.x, b.extents.y) * 0.9f,
+                dir,
+                dist,
+                wallLayer
+            );
+        }
 
         if (hit.collider == null) return false;
 
-        Vector2 toWall = (hit.point - (rb.position + col.offset)).normalized;
-        if (Vector2.Dot(direction.normalized, toWall) <= 0f) return false;
+        Vector2 toWall = (hit.point - center).normalized;
+        if (Vector2.Dot(dir, toWall) <= 0f) return false;
 
         return true;
     }

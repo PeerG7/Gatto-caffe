@@ -79929,6 +79929,10 @@ PrefabInstance:
       value: Player
       objectReference: {fileID: 0}
     - target: {fileID: 3397465124266803378, guid: 739e12f432990d44394a07cc89d82529, type: 3}
+      propertyPath: interactZone
+      value: 
+      objectReference: {fileID: 3006079207269708550}
+    - target: {fileID: 3397465124266803378, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: dataCat1Prefab
       value: 
       objectReference: {fileID: 1500671038587446994, guid: 674566b583f6fde4bb238e43d4da9724, type: 3}
@@ -80034,7 +80038,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: m_Radius
-      value: 1.1534038
+      value: 1.2801222
       objectReference: {fileID: 0}
     - target: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: m_Enabled
@@ -80042,7 +80046,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: m_Offset.x
-      value: 0.009950876
+      value: 0.02434671
+      objectReference: {fileID: 0}
+    - target: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
+      propertyPath: m_Offset.y
+      value: -0.09997153
       objectReference: {fileID: 0}
     - target: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: m_IsTrigger
@@ -80064,6 +80072,10 @@ PrefabInstance:
       propertyPath: moveSpeed
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 6892357196782651707, guid: 739e12f432990d44394a07cc89d82529, type: 3}
+      propertyPath: bodyCollider
+      value: 
+      objectReference: {fileID: 3006079207269708551}
     - target: {fileID: 6892357196782651707, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       propertyPath: catHoldAnchor
       value: 
@@ -80134,6 +80146,9 @@ PrefabInstance:
       addedObject: {fileID: 1342680681}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 3289777199465367212, guid: 739e12f432990d44394a07cc89d82529, type: 3}
+      insertIndex: 2
+      addedObject: {fileID: 3006079207269708551}
+    - targetCorrespondingSourceObject: {fileID: 3289777199465367212, guid: 739e12f432990d44394a07cc89d82529, type: 3}
       insertIndex: -1
       addedObject: {fileID: 3006079207269708539}
     - targetCorrespondingSourceObject: {fileID: 3289777199465367212, guid: 739e12f432990d44394a07cc89d82529, type: 3}
@@ -80203,6 +80218,48 @@ MonoBehaviour:
   restoreDuration: 0.1
   startGrace: 0.6
   unlockDebounce: 0.3
+--- !u!58 &3006079207269708550 stripped
+CircleCollider2D:
+  m_CorrespondingSourceObject: {fileID: 4751500599525997434, guid: 739e12f432990d44394a07cc89d82529, type: 3}
+  m_PrefabInstance: {fileID: 3006079207269708537}
+  m_PrefabAsset: {fileID: 0}
+--- !u!70 &3006079207269708551
+CapsuleCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3006079207269708538}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -0.005553961, y: -0.15551221}
+  m_Size: {x: 1.1998048, y: 2.3550384}
+  m_Direction: 0
 --- !u!1001 &8121089805448946386
 PrefabInstance:
   m_ObjectHideFlags: 0

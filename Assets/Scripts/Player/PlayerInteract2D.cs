@@ -9,6 +9,24 @@ public class PlayerInteract2D : MonoBehaviour
 {
     public float range = 3.0f;
 
+    [Header("Interact Zone (Collider วงกลมไว้ปรับระยะ Interact)")]
+    [Tooltip("ลาก CircleCollider2D ของ Child 'InteractZone' มาใส่ — ระยะ Interact จะใช้รัศมีของวงกลมนี้แทน Range ด้านบน\n" +
+             "(ปรับรัศมีในหน้า Scene ได้เลย เห็นเป็นวงกลมสีเขียว) | เว้นว่าง = ใช้ Range ตามเดิม")]
+    public CircleCollider2D interactZone;
+
+    // จุดศูนย์กลางและรัศมีที่ใช้หาของรอบตัว
+    Vector2 InteractCenter => interactZone != null ? (Vector2)interactZone.bounds.center : (Vector2)transform.position;
+
+    float InteractRange
+    {
+        get
+        {
+            if (interactZone == null) return range;
+            Vector3 s = interactZone.transform.lossyScale;
+            return interactZone.radius * Mathf.Max(Mathf.Abs(s.x), Mathf.Abs(s.y));
+        }
+    }
+
     [Header("Debug")]
     [Tooltip("ติ๊กไว้ชั่วคราว: พิมพ์ Console ว่าปุ่ม A/Y (จอย) มาถึงสคริปต์นี้ไหม และหยุดที่ขั้นไหน")]
     public bool debugPadLog = true;
@@ -113,7 +131,8 @@ public class PlayerInteract2D : MonoBehaviour
         filter.layerMask = ~LayerMask.GetMask("Player");
 
         List<Collider2D> resultList = new List<Collider2D>();
-        Physics2D.OverlapCircle(transform.position, range, filter, resultList);
+        Physics2D.OverlapCircle(InteractCenter, InteractRange, filter, resultList);
+        resultList.RemoveAll(c => c == null || c.transform.IsChildOf(transform)); // ตัด Collider ของ Player เองทุกตัว (Body / InteractZone)
         Collider2D[] hits = resultList.ToArray();
 
         // ==========================================
@@ -146,7 +165,7 @@ public class PlayerInteract2D : MonoBehaviour
         if (playerController != null && playerController.isHoldingCat)
         {
             InteractionZone closestZone = null;
-            float minZoneDist = range;
+            float minZoneDist = InteractRange;
 
             foreach (var zone in FindObjectsOfType<InteractionZone>())
             {
@@ -373,7 +392,8 @@ public class PlayerInteract2D : MonoBehaviour
         filter.layerMask = ~LayerMask.GetMask("Player");
 
         List<Collider2D> resultList = new List<Collider2D>();
-        Physics2D.OverlapCircle(transform.position, range, filter, resultList);
+        Physics2D.OverlapCircle(InteractCenter, InteractRange, filter, resultList);
+        resultList.RemoveAll(c => c == null || c.transform.IsChildOf(transform)); // ตัด Collider ของ Player เองทุกตัว (Body / InteractZone)
 
         List<TraySlot> currentTrays = new List<TraySlot>();
         foreach (var col in resultList)
