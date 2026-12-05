@@ -701,6 +701,7 @@ GameObject:
   - component: {fileID: -5958677009853110603}
   - component: {fileID: 1524529875071597017}
   - component: {fileID: 1604063150532982097}
+  - component: {fileID: -1257528143819622204}
   m_Layer: 0
   m_Name: NPC 1
   m_TagString: Untagged
@@ -778,8 +779,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: 637645723
+  m_SortingLayer: 1
   m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -4837123982989593577, guid: 184d30e9456ab2e40aae9a033f23d7e7, type: 3}
@@ -1186,6 +1187,23 @@ MonoBehaviour:
   popDuration: 0.15
   bobAmount: 0.03
   bobSpeed: 6
+--- !u!114 &-1257528143819622204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1500671038587446994}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
+  updateMode: 1
+  sortPoint: {fileID: 0}
+  sortPointOffset: {x: 0, y: -0.4}
+  resolution: 100
+  baseOrder: 0
 --- !u!1 &1811914116609824871
 GameObject:
   m_ObjectHideFlags: 0
@@ -2397,6 +2415,9 @@ MonoBehaviour:
   nintendo: {fileID: 0}
   showOnKeyboardMouse: []
   showOnGamepad: []
+  reapplyEveryFrame: 1
+  forceSwitch: 1
+  warnIfMissing: 1
 --- !u!1 &5897354228649712350
 GameObject:
   m_ObjectHideFlags: 0
