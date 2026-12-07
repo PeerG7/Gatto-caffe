@@ -250,7 +250,7 @@ Transform:
   m_GameObject: {fileID: 695871952056146945}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -958.706, y: -545.731, z: 0}
+  m_LocalPosition: {x: -959.435, y: -545.59, z: 0}
   m_LocalScale: {x: 0.39074385, y: 0.39074385, z: 0.39074385}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -567,7 +567,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 767ee7c7f863b674ab864f1a21695bd0, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 0cfd41f4a654e854ca0393e435314a48, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1213,8 +1213,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -959.3637, y: -545.6101}
-  m_SizeDelta: {x: 0.5731, y: 0.6824}
+  m_AnchoredPosition: {x: -959.42, y: -545.4693}
+  m_SizeDelta: {x: 0.7145, y: 0.8508}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5785428726442052450
 CanvasRenderer:
@@ -1492,8 +1492,8 @@ Transform:
   m_GameObject: {fileID: 3230129275428023856}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -958.686, y: -545.816, z: 0}
-  m_LocalScale: {x: 0.17379, y: 0.17379, z: 0.17379}
+  m_LocalPosition: {x: -959.415, y: -545.675, z: 0}
+  m_LocalScale: {x: 0.6850605, y: 0.6850605, z: 0.6850605}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 6738748990327985379}
@@ -1547,7 +1547,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 9
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 4606107159434853926, guid: 88e8056f4d7d29d44a8e765df45092d8, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 10b8b283e7f55e54ca526eed4cbbd4e7, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
