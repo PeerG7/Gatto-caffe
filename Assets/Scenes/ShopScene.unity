@@ -1800,14 +1800,14 @@ RectTransform:
   m_GameObject: {fileID: 71673807}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5046936, y: 0.5046936, z: 0.5046936}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 405586534}
+  m_Father: {fileID: 1979704961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -122.99951, y: -87}
+  m_AnchoredPosition: {x: -5.6, y: -78.3}
   m_SizeDelta: {x: 285.7834, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &71673809
@@ -1833,7 +1833,7 @@ MonoBehaviour:
   m_text: Table For 2 Cat
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 90eec4194cb39794289dd8f5d29ed3f2, type: 2}
-  m_sharedMaterial: {fileID: 0}
+  m_sharedMaterial: {fileID: 7765403516857149672, guid: 90eec4194cb39794289dd8f5d29ed3f2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1864,7 +1864,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1896,10 +1896,10 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -44.079697, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &71673810
@@ -11642,16 +11642,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 344858266}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5007599, y: 0.5007599, z: 0.5007599}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1690388967}
+  m_Father: {fileID: 1181981286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 160, y: 0}
+  m_AnchoredPosition: {x: 5.9, y: -53.376755}
   m_SizeDelta: {x: 285.7834, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &344858268
@@ -11708,7 +11708,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -11740,7 +11740,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 0, w: 1.8839722}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -13129,8 +13129,6 @@ RectTransform:
   m_Children:
   - {fileID: 218716945}
   - {fileID: 73190090}
-  - {fileID: 1325521211}
-  - {fileID: 71673808}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -32028,8 +32026,6 @@ RectTransform:
   m_Children:
   - {fileID: 1961792684}
   - {fileID: 1930527452}
-  - {fileID: 1248797302}
-  - {fileID: 1962400456}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -32388,7 +32384,7 @@ SpriteRenderer:
   m_SortingLayer: 1
   m_SortingOrder: 4
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1208040086343421634, guid: 7807c6ca49b2ef64b84804c1ea013828, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 39066a93716843d4da60fd533ba7299b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -35289,6 +35285,7 @@ GameObject:
   - component: {fileID: 1181981288}
   - component: {fileID: 1181981287}
   - component: {fileID: 1181981291}
+  - component: {fileID: 1181981292}
   m_Layer: 0
   m_Name: Table1
   m_TagString: Untagged
@@ -35305,15 +35302,17 @@ RectTransform:
   m_GameObject: {fileID: 1181981285}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.996965, y: 1.996965, z: 1.996965}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 609985378}
+  - {fileID: 344858267}
+  - {fileID: 1851487327}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -545, y: 244}
+  m_AnchoredPosition: {x: -394, y: 8}
   m_SizeDelta: {x: 159, y: 135.0486}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1181981287
@@ -35329,7 +35328,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemButton
   itemData: {fileID: 11400000, guid: 9864119005fd25c4090267329410b064, type: 2}
-  buySoundClip: {fileID: 8300000, guid: 01f93217574822f4b950d21259628feb, type: 3}
+  buySoundClip: {fileID: 8300000, guid: d4fb24a3bafe06a42add6bfe28ea41a4, type: 3}
   sfxVolume: 1
 --- !u!114 &1181981288
 MonoBehaviour:
@@ -35375,34 +35374,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1690388966}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 405586533}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1048926483}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 1181981287}
+        m_TargetAssemblyTypeName: ShopItemButton, Assembly-CSharp
+        m_MethodName: OnClickBuyToInventory
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -35450,6 +35425,25 @@ CanvasRenderer:
   m_GameObject: {fileID: 1181981285}
   m_CullTransparentMesh: 1
 --- !u!114 &1181981291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1181981285}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b101150bf27afe848b0831444ef4098a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIHoverBounce
+  hoverOffset: {x: 0, y: 15}
+  hoverScale: 1.08
+  transitionSpeed: 0.15
+  hoverSfx: {fileID: 0}
+  sfxVolume: 1
+  audioSource: {fileID: 0}
+  disableWhileSmudge: 1
+--- !u!114 &1181981292
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -36314,16 +36308,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1248797301}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.49273878, y: 0.49273878, z: 0.49273878}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1048926484}
+  m_Father: {fileID: 1924326421}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 160, y: 0}
+  m_AnchoredPosition: {x: 2.2, y: -48.5}
   m_SizeDelta: {x: 285.7834, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1248797303
@@ -36349,7 +36343,7 @@ MonoBehaviour:
   m_text: 500$
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 90eec4194cb39794289dd8f5d29ed3f2, type: 2}
-  m_sharedMaterial: {fileID: -1715619880235905553, guid: 48446ff28fbc5dc43b5055edd5323e7f, type: 2}
+  m_sharedMaterial: {fileID: 7765403516857149672, guid: 90eec4194cb39794289dd8f5d29ed3f2, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -36380,7 +36374,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -36415,7 +36409,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1248797304
@@ -51643,14 +51637,14 @@ RectTransform:
   m_GameObject: {fileID: 1325521210}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5046936, y: 0.5046936, z: 0.5046936}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 405586534}
+  m_Father: {fileID: 1979704961}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 160, y: 0}
+  m_AnchoredPosition: {x: 6.1, y: -53.4}
   m_SizeDelta: {x: 291.3782, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1325521212
@@ -51707,7 +51701,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -62367,8 +62361,6 @@ RectTransform:
   m_Children:
   - {fileID: 436244266}
   - {fileID: 1561759297}
-  - {fileID: 344858267}
-  - {fileID: 1851487327}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -66991,16 +66983,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1851487326}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5007599, y: 0.5007599, z: 0.5007599}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1690388967}
+  m_Father: {fileID: 1181981286}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -123, y: -87}
+  m_AnchoredPosition: {x: 7.627655, y: -71.56815}
   m_SizeDelta: {x: 285.7834, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1851487328
@@ -69219,6 +69211,7 @@ GameObject:
   - component: {fileID: 1924326424}
   - component: {fileID: 1924326423}
   - component: {fileID: 1924326422}
+  - component: {fileID: 1924326427}
   m_Layer: 0
   m_Name: Bonsai
   m_TagString: Untagged
@@ -69235,15 +69228,17 @@ RectTransform:
   m_GameObject: {fileID: 1924326420}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 2.0294728, y: 2.0294728, z: 2.0294728}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 222996541}
+  - {fileID: 1248797302}
+  - {fileID: 1962400456}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -147, y: 244}
+  m_AnchoredPosition: {x: 414, y: 11}
   m_SizeDelta: {x: 159, y: 135.0486}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1924326422
@@ -69278,7 +69273,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemButton
   itemData: {fileID: 11400000, guid: c97271cb32c4f2e4cb444738272e0bb4, type: 2}
-  buySoundClip: {fileID: 8300000, guid: 01f93217574822f4b950d21259628feb, type: 3}
+  buySoundClip: {fileID: 8300000, guid: d4fb24a3bafe06a42add6bfe28ea41a4, type: 3}
   sfxVolume: 1
 --- !u!114 &1924326424
 MonoBehaviour:
@@ -69324,10 +69319,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 405586533}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 1924326423}
+        m_TargetAssemblyTypeName: ShopItemButton, Assembly-CSharp
+        m_MethodName: OnClickBuyToInventory
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -69335,30 +69330,6 @@ MonoBehaviour:
           m_FloatArgument: 0
           m_StringArgument: 
           m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1690388966}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 1048926483}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
         m_CallState: 2
 --- !u!114 &1924326425
 MonoBehaviour:
@@ -69398,6 +69369,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1924326420}
   m_CullTransparentMesh: 1
+--- !u!114 &1924326427
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1924326420}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b101150bf27afe848b0831444ef4098a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIHoverBounce
+  hoverOffset: {x: 0, y: 15}
+  hoverScale: 1.08
+  transitionSpeed: 0.15
+  hoverSfx: {fileID: 0}
+  sfxVolume: 1
+  audioSource: {fileID: 0}
+  disableWhileSmudge: 1
 --- !u!1 &1930527451
 GameObject:
   m_ObjectHideFlags: 0
@@ -70367,16 +70357,16 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1962400455}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.49273878, y: 0.49273878, z: 0.49273878}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 1048926484}
+  m_Father: {fileID: 1924326421}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -123, y: -87}
+  m_AnchoredPosition: {x: -86.16008, y: -29.184425}
   m_SizeDelta: {x: 285.7834, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1962400457
@@ -70883,6 +70873,7 @@ GameObject:
   - component: {fileID: 1979704963}
   - component: {fileID: 1979704962}
   - component: {fileID: 1979704966}
+  - component: {fileID: 1979704967}
   m_Layer: 0
   m_Name: Table2
   m_TagString: Untagged
@@ -70899,15 +70890,17 @@ RectTransform:
   m_GameObject: {fileID: 1979704960}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 1.9814, y: 1.9814, z: 1.9814}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 818881935}
+  - {fileID: 1325521211}
+  - {fileID: 71673808}
   m_Father: {fileID: 300793518}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -545, y: 59.524292}
+  m_AnchoredPosition: {x: 22, y: 9}
   m_SizeDelta: {x: 159, y: 135.0486}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1979704962
@@ -70923,7 +70916,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopItemButton
   itemData: {fileID: 11400000, guid: 95c768e553a705741946f15c7ec76bc1, type: 2}
-  buySoundClip: {fileID: 8300000, guid: 01f93217574822f4b950d21259628feb, type: 3}
+  buySoundClip: {fileID: 8300000, guid: d4fb24a3bafe06a42add6bfe28ea41a4, type: 3}
   sfxVolume: 1
 --- !u!114 &1979704963
 MonoBehaviour:
@@ -70969,34 +70962,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 1690388966}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
-      - m_Target: {fileID: 405586533}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 1
-        m_CallState: 2
-      - m_Target: {fileID: 1048926483}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 1979704962}
+        m_TargetAssemblyTypeName: ShopItemButton, Assembly-CSharp
+        m_MethodName: OnClickBuyToInventory
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -71044,6 +71013,25 @@ CanvasRenderer:
   m_GameObject: {fileID: 1979704960}
   m_CullTransparentMesh: 1
 --- !u!114 &1979704966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1979704960}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b101150bf27afe848b0831444ef4098a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIHoverBounce
+  hoverOffset: {x: 0, y: 15}
+  hoverScale: 1.08
+  transitionSpeed: 0.15
+  hoverSfx: {fileID: 0}
+  sfxVolume: 1
+  audioSource: {fileID: 0}
+  disableWhileSmudge: 1
+--- !u!114 &1979704967
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
