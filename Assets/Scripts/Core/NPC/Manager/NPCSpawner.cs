@@ -30,6 +30,9 @@ public class NPCSpawner : MonoBehaviour
     [Header("Scene References")]
     public GameObject relationshipCanvas;
 
+    [Tooltip("ถ้าจุดเกิดไม่อยู่บน NavMesh พอดี จะค้นหาจุดที่ใกล้ที่สุดในรัศมีนี้")]
+    public float spawnSnapDistance = 2f;
+
     public float spawnInterval = 5f;
     private float timer;
     public float minInterval = 3f;
@@ -146,10 +149,24 @@ public class NPCSpawner : MonoBehaviour
         if (prefabToSpawn == null) return null;
 
         Vector3 spawnOffset = new Vector3(Random.Range(-0.3f, 0.3f), Random.Range(-0.3f, 0.3f), 0);
-        GameObject npc = Instantiate(prefabToSpawn, spawnPoint.position + spawnOffset, Quaternion.identity);
+        Vector3 desiredPos = spawnPoint.position + spawnOffset;
+
+        // 🔧 วางแมวบนจุดที่ NavMesh ครอบคลุมจริงเท่านั้น (ไม่งั้น Agent ไม่ถูกสร้างบน NavMesh แล้วสั่งเดินเข้าคิวไม่ได้)
+        if (NavMesh.SamplePosition(desiredPos, out NavMeshHit navHit, spawnSnapDistance, NavMesh.AllAreas))
+        {
+            desiredPos = new Vector3(navHit.position.x, navHit.position.y, desiredPos.z);
+        }
+        else
+        {
+            Debug.LogWarning($"[NPCSpawner] จุดเกิด '{spawnPoint.name}' ไม่อยู่บน NavMesh (ค้นในรัศมี {spawnSnapDistance}) → ข้ามการเกิดแมวตัวนี้ " +
+                             "ให้ตรวจ NavMesh บริเวณจุดเกิด / Bake ใหม่");
+            return null;
+        }
+
+        GameObject npc = Instantiate(prefabToSpawn, desiredPos, Quaternion.identity);
 
         NavMeshAgent agent = npc.GetComponent<NavMeshAgent>();
-        if (agent != null) agent.Warp(spawnPoint.position + spawnOffset);
+        if (agent != null) agent.Warp(desiredPos);
 
         NPCController controller = npc.GetComponent<NPCController>();
         if (controller != null)

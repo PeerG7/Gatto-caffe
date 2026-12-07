@@ -608,7 +608,7 @@ public class NPCController : MonoBehaviour
     {
         isInteractionAllowed = false;
         if (agent == null) agent = GetComponent<NavMeshAgent>();
-        if (agent != null && agent.enabled)
+        if (agent != null && agent.enabled && agent.isOnNavMesh)
         {
             agent.isStopped = false;
             queueHold = false; // เดินไปจุดใหม่ → เล่นอนิเมชันเดินได้อีกครั้ง
@@ -619,6 +619,11 @@ public class NPCController : MonoBehaviour
             currentState = NPCState.InQueue;
 
             if (queuePatienceBarRoot != null) queuePatienceBarRoot.SetActive(true);
+        }
+        else
+        {
+            // 🔧 ไม่อยู่บน NavMesh (เช่น จุดเกิดหลุดนอกพื้นที่ที่ Bake) → สั่ง isStopped / SetDestination ไม่ได้ ข้ามไปแทนที่จะ Error
+            Debug.LogWarning($"[NPCController] {name} ไม่ได้อยู่บน NavMesh จึงเดินเข้าคิวไม่ได้ — ตรวจ NavMesh บริเวณจุดเกิด / Bake ใหม่");
         }
     }
 
