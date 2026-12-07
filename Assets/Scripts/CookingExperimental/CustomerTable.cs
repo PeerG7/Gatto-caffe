@@ -239,20 +239,48 @@ public class CustomerTable : MonoBehaviour
 
         NPCController targetNPC = FindServeTarget(heldItem);
 
-        if (targetNPC != null)
-        {
-            // ปลดล็อคผู้เล่นและปิด UI QTE ทันทีที่เสิร์ฟ
-            PlayerController2D.SetLock(false);
-            CatSystemManager.Instance?.HideInteractionChoice();
-
-            player.ClearItem();
-
-            CompleteServe(targetNPC);
-        }
-        else
+        if (targetNPC == null)
         {
             Debug.Log("ไม่มีแมวตัวไหนบนโต๊ะนี้ที่รออาหาร: " + heldItem);
+            return;
         }
+
+        // ปลดล็อคผู้เล่นและปิด UI QTE ทันทีที่เสิร์ฟ
+        PlayerController2D.SetLock(false);
+        CatSystemManager.Instance?.HideInteractionChoice();
+
+        // 🍽️ เก็บข้อมูลสำหรับอนิเมชั่นอาหารลอย "ก่อน" ClearItem()
+        Sprite dish = player.GetCurrentItemSprite();
+        Vector3 from = player.idleSideRenderer != null
+            ? player.idleSideRenderer.transform.position
+            : player.transform.position;
+        Vector3 to = tableItemRenderer != null
+            ? tableItemRenderer.transform.position
+            : transform.position;
+
+        // ขนาด: คงเท่ากับตอนถือในมือตลอดทางบิน (ไม่ขยายตอนใกล้ถึงโต๊ะ)
+        Vector3? fromScale = player.idleSideRenderer != null
+            ? (Vector3?)player.idleSideRenderer.transform.lossyScale
+            : null;
+        Vector3? toScale = fromScale;
+
+        player.ClearItem();
+
+        // กันเสิร์ฟซ้ำระหว่างอาหารกำลังลอย (FindServeTarget เช็ค !hasBeenServed)
+        targetNPC.hasBeenServed = true;
+
+        // ซ่อนภาพออเดอร์บนโต๊ะระหว่างบิน กันจานซ้อนกัน แล้วเปิดกลับตอนจานลงถึงโต๊ะ
+        bool hadTableIcon = tableItemRenderer != null && tableItemRenderer.enabled;
+        if (hadTableIcon) tableItemRenderer.enabled = false;
+
+        FoodFlyEffect.Play(dish, from, to, fromScale, toScale, sortLike: tableItemRenderer, onArrive: () =>
+        {
+            if (hadTableIcon && tableItemRenderer != null && !string.IsNullOrEmpty(wantedItem))
+                tableItemRenderer.enabled = true;
+
+            // แมวอาจถูกลบระหว่างบิน (หมดวัน/โต๊ะถูกเก็บ)
+            if (targetNPC != null) CompleteServe(targetNPC);
+        });
     }
 
     /// <summary>

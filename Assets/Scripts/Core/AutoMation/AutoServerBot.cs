@@ -51,9 +51,10 @@ public class AutoServerBot : MonoBehaviour
     [Header("Sorting (กันโดรนไปอยู่หลังโต๊ะ/ตัวแมว)")]
     [Tooltip("เปิด = บวก Order in Layer ให้ทุก SpriteRenderer ของโดรนเพื่อให้อยู่หน้าสุด")]
     public bool forceOnTop = true;
-    [Tooltip("ไม่ว่าง = เปลี่ยน Sorting Layer ของโดรนเป็นชื่อนี้ / เว้นว่าง = ใช้ Layer เดิม")]
+    [Tooltip("Sorting Layer for the drone. Empty = use \"Objects\" (the layer YSortGroup puts tables/cats in). Must match, because layer always wins over order.")]
     public string sortingLayerName = "";
-    public int sortingOrderOffset = 500;
+    [Tooltip("Absolute Order in Layer for the drone's main sprite (food/other sprites keep their relative order on top of it). YSortGroup orders are around 10000, so this must be higher.")]
+    public int topSortingOrder = 30000;
 
     private readonly List<SpriteRenderer> renderers = new List<SpriteRenderer>();
     private readonly List<Color> baseColors = new List<Color>();
@@ -127,13 +128,26 @@ public class AutoServerBot : MonoBehaviour
         if (foodRenderer != null && !renderers.Contains(foodRenderer))
             renderers.Add(foodRenderer);
 
+        // Lowest order among the drone's renderers = the base. Others keep their offset above it.
+        int minOrder = int.MaxValue;
+        foreach (SpriteRenderer r in renderers)
+            if (r != null && r.sortingOrder < minOrder) minOrder = r.sortingOrder;
+
+        // Same layer as the YSortGroup objects (tables / cats), otherwise the order is meaningless
+        string layerName = string.IsNullOrEmpty(sortingLayerName) ? "Objects" : sortingLayerName;
+        int layerId = SortingLayer.NameToID(layerName);
+        bool layerValid = SortingLayer.IsValid(layerId);
+        if (forceOnTop && !layerValid)
+            Debug.LogWarning("[AutoServerBot] Sorting Layer '" + layerName + "' not found - create it in Project Settings > Tags and Layers", this);
+
         foreach (SpriteRenderer r in renderers)
         {
             baseColors.Add(r.color);
 
             if (!forceOnTop) continue;
-            if (!string.IsNullOrEmpty(sortingLayerName)) r.sortingLayerName = sortingLayerName;
-            r.sortingOrder += sortingOrderOffset;
+            if (layerValid) r.sortingLayerID = layerId;
+            // Absolute order (not "+= offset"): YSortGroup orders are ~10000, so a small offset stays behind the table
+            r.sortingOrder = Mathf.Clamp(topSortingOrder + (r.sortingOrder - minOrder), short.MinValue, short.MaxValue);
         }
     }
 

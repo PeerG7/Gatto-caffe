@@ -5309,7 +5309,7 @@ GameObject:
   - component: {fileID: 182504735}
   - component: {fileID: 182504734}
   - component: {fileID: 182504733}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Catwalk
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -22359,7 +22359,7 @@ Transform:
   m_GameObject: {fileID: 718461383}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -14.43, y: -14.14, z: 0}
+  m_LocalPosition: {x: -14.43, y: -15.6, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -28228,7 +28228,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -2.1331336, y: -3.4718342}
+  m_Offset: {x: -2.133134, y: -3.758526}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -28238,7 +28238,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 16.079212, y: 0.34602833}
+  m_Size: {x: 16.079212, y: 0.91941214}
   m_EdgeRadius: 0
 --- !u!1 &898368770
 GameObject:
@@ -74971,7 +74971,7 @@ GameObject:
   - component: {fileID: 2126879107}
   - component: {fileID: 2126879106}
   - component: {fileID: 2126879105}
-  m_Layer: 0
+  m_Layer: 11
   m_Name: Catwalk (1)
   m_TagString: Untagged
   m_Icon: {fileID: 0}
