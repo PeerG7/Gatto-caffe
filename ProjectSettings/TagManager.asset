@@ -51,5 +51,8 @@ TagManager:
   - name: Ground
     uniqueID: 3375729839
     locked: 0
+  - name: Wall
+    uniqueID: 675585929
+    locked: 0
   m_RenderingLayers:
   - Default

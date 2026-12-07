@@ -180,13 +180,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshSurface
   m_SerializedVersion: 0
-  m_AgentTypeID: 0
+  m_AgentTypeID: -334000983
   m_CollectObjects: 0
   m_Size: {x: 19.433018, y: 10, z: 11.062447}
   m_Center: {x: 6.528204, y: 2, z: -4.8695517}
   m_LayerMask:
     serializedVersion: 2
-    m_Bits: 4294967295
+    m_Bits: 3648
   m_UseGeometry: 1
   m_DefaultArea: 0
   m_GenerateLinks: 0
@@ -1038,7 +1038,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -7647,8 +7647,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -919237457
-  m_SortingLayer: 2
+  m_SortingLayerID: 675585929
+  m_SortingLayer: 3
   m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: 2017525418380786224, guid: e3e9b95d535b27348afb7b1ea381e59d, type: 3}
@@ -7694,7 +7694,7 @@ MonoBehaviour:
   resolution: 100
   baseOrder: 0
   alwaysShowGizmo: 1
-  forceSortingLayer: Objects
+  forceSortingLayer: Wall
 --- !u!1 &212563562
 GameObject:
   m_ObjectHideFlags: 0
@@ -9562,7 +9562,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -11405,7 +11405,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -15900,7 +15900,7 @@ MonoBehaviour:
   m_Intensity: 0.83
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -16969,7 +16969,7 @@ MonoBehaviour:
   m_Intensity: 0.83
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -18940,8 +18940,8 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: -919237457
-  m_SortingLayer: 2
+  m_SortingLayerID: 675585929
+  m_SortingLayer: 3
   m_SortingOrder: 11
   m_MaskInteraction: 0
   m_Sprite: {fileID: 21300000, guid: 81527cabaaf75c5439272c32dc7ea73e, type: 3}
@@ -18972,7 +18972,7 @@ MonoBehaviour:
   resolution: 100
   baseOrder: 0
   alwaysShowGizmo: 1
-  forceSortingLayer: Objects
+  forceSortingLayer: Wall
 --- !u!1 &596213812
 GameObject:
   m_ObjectHideFlags: 0
@@ -19703,7 +19703,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -22959,7 +22959,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -23994,7 +23994,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -26243,7 +26243,7 @@ MonoBehaviour:
   m_Intensity: 0.83
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -27172,7 +27172,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -27241,7 +27241,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -30018,7 +30018,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -33490,7 +33490,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -36910,7 +36910,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -38008,7 +38008,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -61622,7 +61622,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -63201,7 +63201,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -65287,7 +65287,7 @@ MonoBehaviour:
   m_Intensity: 0.72
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -67536,7 +67536,7 @@ MonoBehaviour:
   m_Intensity: 0.83
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -69142,7 +69142,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -72428,7 +72428,7 @@ MonoBehaviour:
   m_Intensity: 0.36
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 000000009bb30126af8c35c9
+  m_ApplyToSortingLayers: 000000009bb30126af8c35c9899f4428
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0

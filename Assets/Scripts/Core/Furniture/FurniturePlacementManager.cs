@@ -24,6 +24,9 @@ public class FurniturePlacementManager : MonoBehaviour
 
     void Awake() => Instance = this;
 
+    /// <summary>ผีพรีวิวที่กำลังถือค้างอยู่ (ให้ FurnitureManager ซ่อนตอน Bake NavMesh)</summary>
+    public GameObject CurrentGhost => currentGhost;
+
     void Update()
     {
         if (!isBuildMode || currentGhost == null) return;
@@ -135,6 +138,14 @@ public class FurniturePlacementManager : MonoBehaviour
 
     public void RebakeNavMesh()
     {
+        // 🔧 ใช้ทางเดียวกับระบบวางจากคลัง: รอ 2 เฟรมให้ Destroy/SetActive เสร็จก่อนค่อย Bake (กัน Bake ซ้อนกันหลายทาง
+        //    และกัน Bake ตอนของเก่า/ผียังไม่ถูกลบ ซึ่งอบช่องว่างผิดตำแหน่ง)
+        if (FurnitureManager.Instance != null)
+        {
+            FurnitureManager.Instance.RequestNavMeshRebake();
+            return;
+        }
+
         var surface = FindObjectOfType<NavMeshSurface>();
         if (surface == null) return;
 

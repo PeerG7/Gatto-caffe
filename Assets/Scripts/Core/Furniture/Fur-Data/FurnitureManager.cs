@@ -300,12 +300,33 @@ public class FurnitureManager : MonoBehaviour
         return furniture.EvictCats();
     }
 
+    // 🔧 จำค่า isTrigger เดิมของแต่ละ Collider ก่อนสลับเป็น Trigger ตอนพรีวิว แล้วคืนค่าเดิมตอนวางจริง
+    //    (เดิมตั้ง isTrigger = false ให้ "ทุก" Collider ของเฟอร์นิเจอร์ → Trigger ที่ตั้งใจให้เป็น Trigger
+    //     เช่น โซนที่นั่งแมว / โซน Interact / โซนตรวจจับ กลายเป็น Collider ตัน แล้วถูกอบลง NavMesh เป็นช่องว่างใหญ่ → NavMesh ฉีกขาด)
+    private readonly System.Collections.Generic.Dictionary<Collider2D, bool> _originalTrigger =
+        new System.Collections.Generic.Dictionary<Collider2D, bool>();
+
     private void SetObjectCollidersTrigger(GameObject obj, bool isTrigger)
     {
         Collider2D[] colliders = obj.GetComponentsInChildren<Collider2D>();
         foreach (var col in colliders)
         {
-            col.isTrigger = isTrigger;
+            if (col == null) continue;
+
+            if (isTrigger)
+            {
+                if (!_originalTrigger.ContainsKey(col)) _originalTrigger[col] = col.isTrigger;
+                col.isTrigger = true;
+            }
+            else
+            {
+                // คืนค่าเดิมของตัวนั้น — ตัวที่ไม่เคยถูกสลับ (ไม่มีบันทึก) ปล่อยไว้ตามเดิม
+                if (_originalTrigger.TryGetValue(col, out bool original))
+                {
+                    col.isTrigger = original;
+                    _originalTrigger.Remove(col);
+                }
+            }
         }
     }
 
@@ -458,12 +479,18 @@ public class FurnitureManager : MonoBehaviour
             bool hidePreview = preview != null && preview.activeSelf;
             if (hidePreview) preview.SetActive(false);
 
+            // 🔧 ผี (Ghost) ของระบบวางเฟอร์นิเจอร์จากร้านคอม (FurniturePlacementManager) ก็ต้องซ่อนระหว่าง Bake เหมือนกัน
+            GameObject ghost = FurniturePlacementManager.Instance != null ? FurniturePlacementManager.Instance.CurrentGhost : null;
+            bool hideGhost = ghost != null && ghost.activeSelf;
+            if (hideGhost) ghost.SetActive(false);
+
             // 🔧 บังคับให้ Collider2D อัปเดตตำแหน่ง/Scale ล่าสุดก่อนอบ (ไม่งั้นอาจได้ค่าเก่าจากเฟรมที่แล้ว)
             Physics2D.SyncTransforms();
 
             surface.BuildNavMesh();
 
             if (hidePreview && preview != null) preview.SetActive(true);
+            if (hideGhost && ghost != null) ghost.SetActive(true);
         }
         _rebakeRoutine = null;
     }
