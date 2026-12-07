@@ -2529,6 +2529,7 @@ GameObject:
   - component: {fileID: 6033067339714536625}
   - component: {fileID: 545734564493102340}
   - component: {fileID: 3826707526758349480}
+  - component: {fileID: 4289469681066584986}
   m_Layer: 5
   m_Name: Image
   m_TagString: Untagged
@@ -2617,6 +2618,25 @@ MonoBehaviour:
   reapplyEveryFrame: 1
   forceSwitch: 1
   warnIfMissing: 1
+--- !u!114 &4289469681066584986
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6371938180028935628}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
+  updateMode: 0
+  sortPoint: {fileID: 0}
+  sortPointOffset: {x: 0, y: -0.4}
+  resolution: 100
+  baseOrder: 0
+  alwaysShowGizmo: 0
+  forceSortingLayer: Ground
 --- !u!1 &6822143456124411349
 GameObject:
   m_ObjectHideFlags: 0

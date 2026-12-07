@@ -342,7 +342,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -5125,7 +5125,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -7504,8 +7504,8 @@ BoxCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Size: {x: 22.35, y: 17.35, z: 0}
-  m_Center: {x: 4, y: -0.5, z: 0}
+  m_Size: {x: 23.277218, y: 17.35, z: 0}
+  m_Center: {x: 4.463606, y: -0.5, z: 0}
 --- !u!1 &208051857
 GameObject:
   m_ObjectHideFlags: 0
@@ -13494,7 +13494,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -17955,7 +17955,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -18246,7 +18246,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.8906971}
+  m_Offset: {x: 0.00823307, y: 0.8906971}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -18256,7 +18256,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 24, y: 3.0436056}
+  m_Size: {x: 23.160173, y: 3.0436056}
   m_EdgeRadius: 0
 --- !u!1 &555178805
 GameObject:
@@ -18580,6 +18580,7 @@ GameObject:
   m_Component:
   - component: {fileID: 573859336}
   - component: {fileID: 573859335}
+  - component: {fileID: 573859337}
   m_Layer: 0
   m_Name: PalourPalm_0
   m_TagString: Untagged
@@ -18634,7 +18635,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: -1
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2108245410644564177, guid: 81d4814f1a873b94b8dbaa19c9fd8955, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -18661,6 +18662,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &573859337
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 573859334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
+  updateMode: 0
+  sortPoint: {fileID: 0}
+  sortPointOffset: {x: 0, y: -0.4}
+  resolution: 100
+  baseOrder: 0
+  alwaysShowGizmo: 0
+  forceSortingLayer: Ground
 --- !u!1 &579912071
 GameObject:
   m_ObjectHideFlags: 0
@@ -23840,6 +23860,103 @@ MonoBehaviour:
   references:
     version: 2
     RefIds: []
+--- !u!1 &782572438
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 782572439}
+  - component: {fileID: 782572441}
+  - component: {fileID: 782572440}
+  m_Layer: 12
+  m_Name: Blocker4
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &782572439
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782572438}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 12.95, y: -7.44, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1027718378}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &782572440
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782572438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7e35b87c9677c34ba14dc4760659d8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlacementBlocker
+  mode: 0
+  furnitureIDs:
+  - TableSet 1 Seat
+  - TableSet 2 Seat
+  showGizmo: 1
+  gizmoColor: {r: 1, g: 0, b: 0, a: 0.25}
+--- !u!61 &782572441
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 782572438}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -4.3153005, y: 1.0578074}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.5142965, y: 6.898278}
+  m_EdgeRadius: 0
 --- !u!1 &782688029
 GameObject:
   m_ObjectHideFlags: 0
@@ -24895,6 +25012,7 @@ GameObject:
   m_Component:
   - component: {fileID: 813414881}
   - component: {fileID: 813414880}
+  - component: {fileID: 813414882}
   m_Layer: 0
   m_Name: shopBG2_0 (1)
   m_TagString: Untagged
@@ -24976,6 +25094,25 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: -90}
+--- !u!114 &813414882
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 813414879}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
+  updateMode: 0
+  sortPoint: {fileID: 0}
+  sortPointOffset: {x: 0, y: -0.4}
+  resolution: 100
+  baseOrder: 0
+  alwaysShowGizmo: 0
+  forceSortingLayer: ground
 --- !u!1 &813421467
 GameObject:
   m_ObjectHideFlags: 0
@@ -28579,6 +28716,103 @@ GameObject:
   m_CorrespondingSourceObject: {fileID: 5182767118540240235, guid: 739e12f432990d44394a07cc89d82529, type: 3}
   m_PrefabInstance: {fileID: 3006079207269708537}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &912405918
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 912405919}
+  - component: {fileID: 912405921}
+  - component: {fileID: 912405920}
+  m_Layer: 12
+  m_Name: Blocker3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &912405919
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912405918}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -7.97, y: -7.52, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1027718378}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &912405920
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912405918}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7e35b87c9677c34ba14dc4760659d8e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlacementBlocker
+  mode: 0
+  furnitureIDs:
+  - TableSet 1 Seat
+  - TableSet 2 Seat
+  showGizmo: 1
+  gizmoColor: {r: 1, g: 0, b: 0, a: 0.25}
+--- !u!61 &912405921
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 912405918}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: -4.3695602, y: 0.28460526}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 1.405777, y: 5.351874}
+  m_EdgeRadius: 0
 --- !u!1 &913163335
 GameObject:
   m_ObjectHideFlags: 0
@@ -28844,7 +29078,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -31409,6 +31643,8 @@ Transform:
   m_Children:
   - {fileID: 1902822911}
   - {fileID: 1308247061}
+  - {fileID: 912405919}
+  - {fileID: 782572439}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1029834037
@@ -32303,7 +32539,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -34231,7 +34467,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -35699,7 +35935,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -68072,7 +68308,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
@@ -70411,7 +70647,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 262189d71389cf0458458abc36503c1c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YSortGroup
-  updateMode: 1
+  updateMode: 0
   sortPoint: {fileID: 0}
   sortPointOffset: {x: 0, y: -0.4}
   resolution: 100
